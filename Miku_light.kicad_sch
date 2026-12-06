@@ -5600,7 +5600,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1fdcf3c-8eb1-467e-9ea2-54a14017985d")
-		(property "Reference" "R1"
+		(property "Reference" "Red1"
 			(at 52.07 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5660,7 +5660,7 @@
 		(instances
 			(project "Miku_light"
 				(path "/bc03ef66-a13f-41cc-912a-5331a9e2e27b"
-					(reference "R1")
+					(reference "Red1")
 					(unit 1)
 				)
 			)
