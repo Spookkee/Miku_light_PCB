@@ -670,7 +670,7 @@
         "uuid": "bc03ef66-a13f-41cc-912a-5331a9e2e27b"
       }
     ],
-    "used_designators": "U1,#PWR1-15,BD1-11,D1,C1,Q1-5,R1-8,V+1,Rw1,GND1-2,PGD1,MOSI1,PGC1,VCC1,Vcc1-3,Vpp1,+Batt1,Batt+1,BD_B1,BD_G1-5,BD_R1,BG_W1,ICSPGND1,Rb1,Rg1,Rr1,SW1,B1,G1,Qb1,Qg1,Qr1,Qw1,W1,+1,\\-1,MISO1,RESET1,SCK1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
