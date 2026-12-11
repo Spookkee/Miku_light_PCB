@@ -1,2 +1,4 @@
 *.DRL
-*.GBR*
+*.GBR
+*.GBRJOB
+*zip
